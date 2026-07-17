@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Vector store / generated data (never commit these)
+chroma_langchain_db/
+*.sqlite3
+*.bin
+*.faiss
+
+# Model / HF cache
+.cache/
+.huggingface/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.idea/
+.vscode/

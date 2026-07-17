@@ -1,0 +1,20 @@
+# Core RAG stack
+langchain-core
+langchain-community
+langchain-chroma
+langchain-text-splitters
+llama-index
+
+# Embeddings and models
+torch
+transformers
+sentence-transformers
+huggingface-hub
+
+# Local LLM runtime (Ollama must be installed separately: https://ollama.com)
+ollama
+
+# Utilities
+numpy
+pydantic
+pypdf
