@@ -20,12 +20,6 @@ This project handles that with two ideas that go beyond off-the-shelf splitting:
 splitter that respects backward context, and an LLM assembly agent that stitches fragments back
 into complete questions before they are ever embedded.
 
-### Example input
-
-The raw pages look like this: image-heavy question papers wrapped in exam-portal metadata.
-
-![Example exam page](Main/Assets/StartingPage.png)
-
 ## What it does
 
 1. **Load.** Recursively discovers PDFs and loads them page by page (`PyPDFLoader`).
